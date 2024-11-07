@@ -1,0 +1,42 @@
+D:\Project_Freeliance\Teknika\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.dll
+D:\Project_Freeliance\Teknika\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.pdb
+D:\Project_Freeliance\Teknika\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\bin\Debug\DocumentFormat.OpenXml.dll
+D:\Project_Freeliance\Teknika\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.csprojResolveAssemblyReference.cache
+D:\Project_Freeliance\Teknika\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.dll
+D:\Project_Freeliance\Teknika\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.pdb
+D:\Project_Freeliance\Teknika\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.dll
+D:\Project_Freeliance\Teknika\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.pdb
+D:\Project_Freeliance\Teknika\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\bin\Debug\DocumentFormat.OpenXml.dll
+D:\Project_Freeliance\Teknika\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.dll
+D:\Project_Freeliance\Teknika\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.pdb
+D:\Project_Freeliance\Teknika\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.csprojResolveAssemblyReference.cache
+D:\Project_Freeliance\Teknika\Gama\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.dll
+D:\Project_Freeliance\Teknika\Gama\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.pdb
+D:\Project_Freeliance\Teknika\Gama\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\bin\Debug\DocumentFormat.OpenXml.dll
+D:\Project_Freeliance\Teknika\Gama\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.dll
+D:\Project_Freeliance\Teknika\Gama\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.pdb
+D:\Project_Freeliance\Teknika\Gama\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.csprojResolveAssemblyReference.cache
+D:\Teknika\DATA\GamaFrom_LOBO-PC\Gama\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.dll
+D:\Teknika\DATA\GamaFrom_LOBO-PC\Gama\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.pdb
+D:\Teknika\DATA\GamaFrom_LOBO-PC\Gama\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\bin\Debug\DocumentFormat.OpenXml.dll
+D:\Teknika\DATA\GamaFrom_LOBO-PC\Gama\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.dll
+D:\Teknika\DATA\GamaFrom_LOBO-PC\Gama\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.pdb
+D:\Teknika\DATA\GamaFrom_LOBO-PC\Gama\GamaCodeVersion\GamaEnhancement_FinalCopy\gama\RadiographyTracking\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.csprojResolveAssemblyReference.cache
+D:\Teknika\DATA\GAMA_RADIOGRAPHY_TRACKER\GamaCodeVersion\GIT\Trunk\GamaWebApplication\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.dll
+D:\Teknika\DATA\GAMA_RADIOGRAPHY_TRACKER\GamaCodeVersion\GIT\Trunk\GamaWebApplication\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.pdb
+D:\Teknika\DATA\GAMA_RADIOGRAPHY_TRACKER\GamaCodeVersion\GIT\Trunk\GamaWebApplication\WordDocumentGenerator.Library\bin\Debug\DocumentFormat.OpenXml.dll
+D:\Teknika\DATA\GAMA_RADIOGRAPHY_TRACKER\GamaCodeVersion\GIT\Trunk\GamaWebApplication\WordDocumentGenerator.Library\bin\Debug\DocumentFormat.OpenXml.xml
+D:\Teknika\DATA\GAMA_RADIOGRAPHY_TRACKER\GamaCodeVersion\GIT\Trunk\GamaWebApplication\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.csproj.CoreCompileInputs.cache
+D:\Teknika\DATA\GAMA_RADIOGRAPHY_TRACKER\GamaCodeVersion\GIT\Trunk\GamaWebApplication\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.csproj.CopyComplete
+D:\Teknika\DATA\GAMA_RADIOGRAPHY_TRACKER\GamaCodeVersion\GIT\Trunk\GamaWebApplication\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.dll
+D:\Teknika\DATA\GAMA_RADIOGRAPHY_TRACKER\GamaCodeVersion\GIT\Trunk\GamaWebApplication\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.pdb
+D:\Teknika\DATA\GAMA_RADIOGRAPHY_TRACKER\GamaCodeVersion\GIT\Trunk\GamaWebApplication\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.csproj.AssemblyReference.cache
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.dll
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.pdb
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\bin\Debug\DocumentFormat.OpenXml.dll
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\bin\Debug\DocumentFormat.OpenXml.xml
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.csproj.CoreCompileInputs.cache
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.dll
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.pdb
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.csproj.AssemblyReference.cache
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Debug\WordDocu.5EB4ADFB.Up2Date

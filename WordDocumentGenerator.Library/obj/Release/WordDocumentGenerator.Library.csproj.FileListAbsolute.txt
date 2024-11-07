@@ -1,0 +1,9 @@
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\bin\Release\WordDocumentGenerator.Library.dll
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\bin\Release\WordDocumentGenerator.Library.pdb
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\bin\Release\DocumentFormat.OpenXml.dll
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\bin\Release\DocumentFormat.OpenXml.xml
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Release\WordDocumentGenerator.Library.csproj.CoreCompileInputs.cache
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Release\WordDocumentGenerator.Library.dll
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Release\WordDocumentGenerator.Library.pdb
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Release\WordDocumentGenerator.Library.csproj.AssemblyReference.cache
+D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Release\WordDocu.5EB4ADFB.Up2Date

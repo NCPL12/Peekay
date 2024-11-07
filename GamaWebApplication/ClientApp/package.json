@@ -1,0 +1,83 @@
+{
+  "name": "gamawebapplication",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@coreui/coreui": "^4.1.0",
+    "@coreui/icons": "^2.1.0",
+    "@coreui/icons-react": "2.0.0",
+    "@coreui/react": "4.0.0",
+    "@syncfusion/ej2-grids": "^18.4.41",
+    "@syncfusion/ej2-react-buttons": "^18.4.41",
+    "@syncfusion/ej2-react-calendars": "^18.4.41",
+    "@syncfusion/ej2-react-charts": "^18.4.41",
+    "@syncfusion/ej2-react-dropdowns": "^18.4.41",
+    "@syncfusion/ej2-react-grids": "^18.4.41",
+    "@syncfusion/ej2-react-inputs": "^18.4.47",
+    "@syncfusion/ej2-react-navigations": "^18.4.41",
+    "@syncfusion/ej2-react-popups": "^19.4.50",
+    "bootstrap": "^4.6.1",
+    "formik": "^2.2.9",
+    "jquery": "^3.6.0",
+    "lodash": "^4.17.21",
+    "merge": "^1.2.1",
+    "oidc-client": "^1.11.5",
+    "prop-types": "^15.8.1",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-redux": "^7.2.5",
+    "react-router-bootstrap": "^0.25.0",
+    "react-router-dom": "^5.3.0",
+    "react-scripts": "^5.0.1",
+    "react-toastify": "^8.1.1",
+    "reactstrap": "^8.10.1",
+    "redux": "4.1.1",
+    "rimraf": "^2.6.2",
+    "sass": "^1.79.5",
+    "simplebar-react": "^2.3.6"
+  },
+  "devDependencies": {
+    "@babel/eslint-parser": "^7.25.9",
+    "@babel/preset-react": "^7.25.9",
+    "ajv": "^8.17.1",
+    "cross-env": "^5.2.0",
+    "eslint": "^6.8.0",
+    "eslint-config-react-app": "^5.2.1",
+    "eslint-plugin-flowtype": "^4.7.0",
+    "eslint-plugin-import": "^2.25.4",
+    "eslint-plugin-jsx-a11y": "^6.5.1",
+    "eslint-plugin-react": "^7.28.0",
+    "nan": "^2.15.0",
+    "typescript": "^3.9.10"
+  },
+  "eslintConfig": {
+    "extends": "react-app",
+    "parserOptions": {
+      "parser": "@babel/eslint-parser",
+      "requireConfigFile": false
+    },
+	"env": {
+        "browser": true,
+        "node": true
+    }
+  },
+  "scripts": {
+    "start": "rimraf ./build && react-scripts --openssl-legacy-provider start",
+    "build": "react-scripts build",
+    "test": "cross-env CI=true react-scripts test --env=jsdom",
+    "eject": "react-scripts eject",
+    "lint": "eslint ./src/"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

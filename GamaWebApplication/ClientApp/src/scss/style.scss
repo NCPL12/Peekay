@@ -1,0 +1,39 @@
+// If you want to override variables do it here
+@import "variables";
+
+$enable-ltr: true;
+$enable-rtl: true;
+
+// Import CoreUI styles
+@import "@coreui/coreui/scss/coreui";
+
+@import "layout";
+
+// If you want to add something do it here
+@import "custom";
+
+.gridValidation {
+    background-color: orangered;
+}
+
+.alignmentPaddingTop {
+    padding-top: calc(0.375rem + 1px);
+}
+
+.customCheckbox {
+    margin-top: 0.5rem;
+}
+
+.updateHeightForLoginScreen {
+    min-height: 80vh !important;
+}
+
+.footerforLogin {
+    background-color: #0e1215;
+    height: 60px !important;
+    display: grid !important;
+}
+
+.changeMousePointer{
+    cursor:pointer !important;
+}
