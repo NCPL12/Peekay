@@ -1,10 +1,48 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Gama\\Gama Web Application\\GamaWebAPI\\",
+  "WorkspaceRootPath": "D:\\PeekayWebApplication\\GamaWebAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|d:\\gama\\gama web application\\gamawebapi\\gama_webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|d:\\peekaywebapplication\\gamawebapi\\gama_webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|solutionrelative:gama_webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|d:\\peekaywebapplication\\gamawebapi\\gama_webapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|solutionrelative:gama_webapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|d:\\peekaywebapplication\\gamawebapi\\gama_webapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|solutionrelative:gama_webapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|d:\\peekaywebapplication\\gamawebapi\\gama_webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|solutionrelative:gama_webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|d:\\peekaywebapplication\\gamawebapi\\gama_webapi\\repository\\rgreportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|solutionrelative:gama_webapi\\repository\\rgreportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|d:\\peekaywebapplication\\gamawebapi\\gama_webapi\\repository\\changerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|solutionrelative:gama_webapi\\repository\\changerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E6C7901-26C3-4539-9F22-D7F7CFFA0E9F}|Gama_Models\\Gama_Model.csproj|d:\\peekaywebapplication\\gamawebapi\\gama_models\\viewmodel\\changelog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E6C7901-26C3-4539-9F22-D7F7CFFA0E9F}|Gama_Models\\Gama_Model.csproj|solutionrelative:gama_models\\viewmodel\\changelog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|d:\\peekaywebapplication\\gamawebapi\\gama_webapi\\repository.interface\\ichangerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|solutionrelative:gama_webapi\\repository.interface\\ichangerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|d:\\peekaywebapplication\\gamawebapi\\gama_webapi\\controllers\\castingstatusreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDB7715-CC8A-4DF3-8795-11928AC4C7E9}|Gama_WebAPI\\Gama_WebAPI.csproj|solutionrelative:gama_webapi\\controllers\\castingstatusreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NCPL\\source\\repos\\PeekayWebApplication\\GamaIdentityServer\\GamaIdentityServer\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NCPL\\source\\repos\\PeekayWebApplication\\GamaIdentityServer\\GamaIdentityServer\\Startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,24 +52,141 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IChangeRepository.cs",
+              "DocumentMoniker": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\Repository.Interface\\IChangeRepository.cs",
+              "RelativeDocumentMoniker": "Gama_WebAPI\\Repository.Interface\\IChangeRepository.cs",
+              "ToolTip": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\Repository.Interface\\IChangeRepository.cs",
+              "RelativeToolTip": "Gama_WebAPI\\Repository.Interface\\IChangeRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T09:45:39.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Gama_WebAPI\\Program.cs",
+              "ToolTip": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\Program.cs",
+              "RelativeToolTip": "Gama_WebAPI\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T09:11:03.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CastingStatusReportController.cs",
+              "DocumentMoniker": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\Controllers\\CastingStatusReportController.cs",
+              "RelativeDocumentMoniker": "Gama_WebAPI\\Controllers\\CastingStatusReportController.cs",
+              "ToolTip": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\Controllers\\CastingStatusReportController.cs",
+              "RelativeToolTip": "Gama_WebAPI\\Controllers\\CastingStatusReportController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T09:44:28.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\Startup.cs",
+              "RelativeDocumentMoniker": "Gama_WebAPI\\Startup.cs",
+              "ToolTip": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\Startup.cs",
+              "RelativeToolTip": "Gama_WebAPI\\Startup.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T09:33:27.094Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\Gama\\Gama Web Application\\GamaWebAPI\\Gama_WebAPI\\appsettings.json",
+              "DocumentMoniker": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\appsettings.json",
               "RelativeDocumentMoniker": "Gama_WebAPI\\appsettings.json",
-              "ToolTip": "D:\\Gama\\Gama Web Application\\GamaWebAPI\\Gama_WebAPI\\appsettings.json",
+              "ToolTip": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\appsettings.json",
               "RelativeToolTip": "Gama_WebAPI\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAA8AAABhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2024-10-17T13:47:41.492Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Gama_WebAPI\\WeatherForecast.cs",
+              "ToolTip": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "Gama_WebAPI\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T13:30:41.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChangeLog.cs",
+              "DocumentMoniker": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_Models\\ViewModel\\ChangeLog.cs",
+              "RelativeDocumentMoniker": "Gama_Models\\ViewModel\\ChangeLog.cs",
+              "ToolTip": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_Models\\ViewModel\\ChangeLog.cs",
+              "RelativeToolTip": "Gama_Models\\ViewModel\\ChangeLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T09:46:17.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChangeRepository.cs",
+              "DocumentMoniker": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\Repository\\ChangeRepository.cs",
+              "RelativeDocumentMoniker": "Gama_WebAPI\\Repository\\ChangeRepository.cs",
+              "ToolTip": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\Repository\\ChangeRepository.cs",
+              "RelativeToolTip": "Gama_WebAPI\\Repository\\ChangeRepository.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T09:49:34.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RGReportRepository.cs",
+              "DocumentMoniker": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\Repository\\RGReportRepository.cs",
+              "RelativeDocumentMoniker": "Gama_WebAPI\\Repository\\RGReportRepository.cs",
+              "ToolTip": "D:\\PeekayWebApplication\\GamaWebAPI\\Gama_WebAPI\\Repository\\RGReportRepository.cs",
+              "RelativeToolTip": "Gama_WebAPI\\Repository\\RGReportRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T09:50:04.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\NCPL\\source\\repos\\PeekayWebApplication\\GamaIdentityServer\\GamaIdentityServer\\Startup.cs",
+              "ToolTip": "C:\\Users\\NCPL\\source\\repos\\PeekayWebApplication\\GamaIdentityServer\\GamaIdentityServer\\Startup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T07:48:25.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NCPL\\source\\repos\\PeekayWebApplication\\GamaIdentityServer\\GamaIdentityServer\\Program.cs",
+              "ToolTip": "C:\\Users\\NCPL\\source\\repos\\PeekayWebApplication\\GamaIdentityServer\\GamaIdentityServer\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T07:44:24.509Z"
             }
           ]
         }

@@ -40,3 +40,10 @@ D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Debug\WordDocumen
 D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.pdb
 D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.csproj.AssemblyReference.cache
 D:\Gama\Gama Web Application\WordDocumentGenerator.Library\obj\Debug\WordDocu.5EB4ADFB.Up2Date
+D:\PeekayWebApplication\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.dll
+D:\PeekayWebApplication\WordDocumentGenerator.Library\bin\Debug\WordDocumentGenerator.Library.pdb
+D:\PeekayWebApplication\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.csproj.AssemblyReference.cache
+D:\PeekayWebApplication\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.csproj.CoreCompileInputs.cache
+D:\PeekayWebApplication\WordDocumentGenerator.Library\obj\Debug\WordDocu.5EB4ADFB.Up2Date
+D:\PeekayWebApplication\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.dll
+D:\PeekayWebApplication\WordDocumentGenerator.Library\obj\Debug\WordDocumentGenerator.Library.pdb

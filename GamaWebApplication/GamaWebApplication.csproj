@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net5.0-windows</TargetFramework>
@@ -35,7 +35,7 @@
 
   <ItemGroup>
     <Reference Include="DocumentFormat.OpenXml">
-      <HintPath>C:\Program Files (x86)\Open XML SDK\V2.5\lib\DocumentFormat.OpenXml.dll</HintPath>
+      <HintPath>..\WordDocumentGenerator.Library\bin\Debug\DocumentFormat.OpenXml.dll</HintPath>
     </Reference>
     <Reference Include="Gama_Model">
       <HintPath>..\GamaWebAPI\Gama_Models\bin\Debug\netcoreapp3.1\Gama_Model.dll</HintPath>

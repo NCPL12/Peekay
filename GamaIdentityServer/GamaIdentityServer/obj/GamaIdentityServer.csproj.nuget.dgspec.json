@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Gama\\Gama Web Application\\GamaIdentityServer\\GamaIdentityServer\\GamaIdentityServer.csproj": {}
+    "C:\\Users\\NCPL\\Source\\Repos\\PeekayWebApplication\\GamaIdentityServer\\GamaIdentityServer\\GamaIdentityServer.csproj": {}
   },
   "projects": {
-    "D:\\Gama\\Gama Web Application\\GamaIdentityServer\\GamaIdentityServer\\GamaIdentityServer.csproj": {
+    "C:\\Users\\NCPL\\Source\\Repos\\PeekayWebApplication\\GamaIdentityServer\\GamaIdentityServer\\GamaIdentityServer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Gama\\Gama Web Application\\GamaIdentityServer\\GamaIdentityServer\\GamaIdentityServer.csproj",
+        "projectUniqueName": "C:\\Users\\NCPL\\Source\\Repos\\PeekayWebApplication\\GamaIdentityServer\\GamaIdentityServer\\GamaIdentityServer.csproj",
         "projectName": "GamaIdentityServer",
-        "projectPath": "D:\\Gama\\Gama Web Application\\GamaIdentityServer\\GamaIdentityServer\\GamaIdentityServer.csproj",
-        "packagesPath": "C:\\Users\\opc\\.nuget\\packages\\",
-        "outputPath": "D:\\Gama\\Gama Web Application\\GamaIdentityServer\\GamaIdentityServer\\obj\\",
+        "projectPath": "C:\\Users\\NCPL\\Source\\Repos\\PeekayWebApplication\\GamaIdentityServer\\GamaIdentityServer\\GamaIdentityServer.csproj",
+        "packagesPath": "C:\\Users\\NCPL\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\NCPL\\Source\\Repos\\PeekayWebApplication\\GamaIdentityServer\\GamaIdentityServer\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\opc\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\NCPL\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -34,6 +34,11 @@
           "warnAsError": [
             "NU1605"
           ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
         }
       },
       "frameworks": {
@@ -45,7 +50,8 @@
             "net47",
             "net471",
             "net472",
-            "net48"
+            "net48",
+            "net481"
           ],
           "assetTargetFallback": true,
           "warn": true,
@@ -57,7 +63,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.100\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     }
